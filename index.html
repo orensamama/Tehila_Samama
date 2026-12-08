@@ -1759,16 +1759,16 @@ html.a11y-links a {
     <div class="music-grid">
 
       <!-- סינגל חדש — במה מרכזית -->
-      <div class="music-card-featured" aria-label="מחרוזת אלול — סינגל חדש">
+      <div class="music-card-featured" aria-label="חשוף — סינגל חדש">
         <div class="music-card-featured-text">
-          <span class="music-card-featured-badge">✦ סינגל חדש — לכבוד אלול</span>
-          <span class="music-card-featured-title">מחרוזת אלול</span>
+          <span class="music-card-featured-badge">✦ סינגל חדש — לחנוכה</span>
+          <span class="music-card-featured-title">חשוף</span>
           <div class="music-card-featured-actions">
-            <a class="music-card-featured-cta" href="https://orcd.co/machrozetelul" target="_blank" rel="noopener">
+            <a class="music-card-featured-cta" href="https://orcd.co/tehilahasuf" target="_blank" rel="noopener">
               <i class="fa-solid fa-headphones" aria-hidden="true"></i>
               האזנה בכל הפלטפורמות
             </a>
-            <button class="music-card-featured-cta-yt" type="button" onclick="playMedia('D1nAxrkSYdE','מחרוזת אלול','סינגל חדש')">
+            <button class="music-card-featured-cta-yt" type="button" onclick="playMedia('P4rmUTuMhgU','חשוף','סינגל חדש')">
               <i class="fa-brands fa-youtube" aria-hidden="true"></i>
               צפייה ביוטיוב
             </button>
@@ -1778,6 +1778,13 @@ html.a11y-links a {
           <i class="fa-solid fa-music"></i>
         </span>
       </div>
+
+      <!-- סינגל קודם -->
+      <a class="music-card" href="https://orcd.co/machrozetelul" target="_blank" rel="noopener" aria-label="סינגל — מחרוזת אלול">
+        <span class="music-card-label">סינגל</span>
+        <span class="music-card-name">מחרוזת אלול</span>
+        <span class="music-card-arrow">האזנה ← </span>
+      </a>
 
       <!-- סינגל קודם -->
       <a class="music-card" href="https://orcd.co/pashutmitgagat" target="_blank" rel="noopener" aria-label="סינגל — פשוט מתגעגעת">
@@ -2353,17 +2360,17 @@ if (!reduceMotion) {
 
 <!-- FLOATING SINGLE PLAYER -->
 <div class="single-player" id="singlePlayer">
-  <button class="single-player-btn" id="singlePlayerBtn" type="button" aria-label="נגן את הסינגל החדש — מחרוזת אלול">
+  <button class="single-player-btn" id="singlePlayerBtn" type="button" aria-label="נגן את הסינגל החדש — חשוף">
     <i class="fa-solid fa-play" aria-hidden="true"></i>
   </button>
   <span class="single-player-info">
     <span class="single-player-label">
       <span class="single-player-pulse" aria-hidden="true"></span>
-      הסינגל החדש · מחרוזת אלול
+      הסינגל החדש · חשוף
     </span>
-    <a class="single-player-link" href="https://orcd.co/machrozetelul" target="_blank" rel="noopener">לכל פלטפורמות הסטרימינג ←</a>
+    <a class="single-player-link" href="https://orcd.co/tehilahasuf" target="_blank" rel="noopener">לכל פלטפורמות הסטרימינג ←</a>
   </span>
-  <audio id="singleAudio" preload="none" src="assets/audio/machrozet-elul.m4a"></audio>
+  <audio id="singleAudio" preload="none" src="assets/audio/hasof.m4a"></audio>
 </div>
 
 <script>
@@ -2394,14 +2401,14 @@ if (!reduceMotion) {
     icon.classList.remove('fa-play');
     icon.classList.add('fa-pause');
     btn.classList.add('is-playing');
-    btn.setAttribute('aria-label', 'השהה את הסינגל — מחרוזת אלול');
+    btn.setAttribute('aria-label', 'השהה את הסינגל — חשוף');
   });
 
   audio.addEventListener('pause', function() {
     icon.classList.remove('fa-pause');
     icon.classList.add('fa-play');
     btn.classList.remove('is-playing');
-    btn.setAttribute('aria-label', 'נגן את הסינגל החדש — מחרוזת אלול');
+    btn.setAttribute('aria-label', 'נגן את הסינגל החדש — חשוף');
   });
 
   audio.addEventListener('ended', function() {
